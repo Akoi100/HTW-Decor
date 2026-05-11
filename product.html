@@ -73,22 +73,22 @@
                 <span></span>
             </div>
             <a href="index.html" class="logo serif">HTW DECOR</a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="product.html">Shop Magnets</a></li>
-                <li><a href="index.html#how-it-works">How it Works</a></li>
-                <li><a href="cart.html" id="cart-count">Cart (0)</a></li>
-            </ul>
-            <a href="cart.html" class="btn btn-primary">Checkout</a>
+            <div class="nav-right">
+                <a href="cart.html" class="btn btn-primary">Checkout</a>
+            </div>
         </div>
     </nav>
 
+    <div class="menu-overlay" id="menu-overlay"></div>
+
     <div class="mobile-menu" id="mobile-menu-overlay">
+        <div class="serif" style="font-size: 1.5rem; color: var(--primary-gold); margin-bottom: 2rem;">HTW DECOR</div>
         <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
         <a href="product.html">Shop Magnets</a>
-        <a href="index.html#how-it-works">How it Works</a>
-        <a href="cart.html">Cart (0)</a>
-        <a href="cart.html" class="btn btn-primary">Checkout</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="cart.html" id="cart-count">Cart (0)</a>
+        <a href="cart.html" class="btn btn-primary" style="margin-top: auto;">Checkout</a>
     </div>
 
     <main class="container" style="padding-top: 50px;">
@@ -140,9 +140,31 @@
         </div>
     </main>
 
-    <footer style="padding: 50px 0; background: var(--text-dark); color: white; margin-top: 100px;">
+    <footer style="padding: 100px 0 50px; background: var(--text-dark); color: white;">
         <div class="container">
-            <p style="text-align: center; color: #888; font-size: 0.9rem;">&copy; 2026 HTW Decor. Premium Custom Decor.</p>
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 60px; margin-bottom: 40px;">
+                <div class="footer-brand">
+                    <div class="logo serif" style="color: var(--primary-gold-light); margin-bottom: 1.5rem; justify-self: start; position: relative; left: 0; transform: none;">HTW DECOR</div>
+                    <p style="color: #888; max-width: 300px;">Transforming your favorite moments into luxury custom photo magnets.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 1rem;">
+                        <li><a href="index.html" style="color: #ccc;">Home</a></li>
+                        <li><a href="index.html#about" style="color: #ccc;">About Us</a></li>
+                        <li><a href="product.html" style="color: #ccc;">Shop Magnets</a></li>
+                        <li><a href="index.html#contact" style="color: #ccc;">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Follow Us</h4>
+                    <div style="display: flex; gap: 1.5rem;">
+                        <a href="#" style="color: #ccc;">Instagram</a>
+                        <a href="#" style="color: #ccc;">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: #666; font-size: 0.85rem;">&copy; 2026 HTW Decor. All rights reserved.</p>
         </div>
     </footer>
 

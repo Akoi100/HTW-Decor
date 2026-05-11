@@ -16,22 +16,24 @@
                 <span></span>
             </div>
             <a href="index.html" class="logo serif">HTW DECOR</a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="product.html">Shop Magnets</a></li>
-                <li><a href="#how-it-works">How it Works</a></li>
-                <li><a href="cart.html">Cart (0)</a></li>
-            </ul>
-            <a href="product.html" class="btn btn-primary">Order Now</a>
+            <div class="nav-right">
+                <a href="product.html" class="btn btn-primary">Order Now</a>
+            </div>
         </div>
     </nav>
 
+    <div class="menu-overlay" id="menu-overlay"></div>
+
     <div class="mobile-menu" id="mobile-menu-overlay">
+        <div class="serif" style="font-size: 1.5rem; color: var(--primary-gold); margin-bottom: 2rem;">HTW DECOR</div>
         <a href="index.html">Home</a>
+        <a href="#about">About Us</a>
         <a href="product.html">Shop Magnets</a>
-        <a href="#how-it-works">How it Works</a>
-        <a href="cart.html">Cart (0)</a>
-        <a href="product.html" class="btn btn-primary">Start Creating</a>
+        <a href="#contact">Contact</a>
+        <a href="cart.html">My Cart (0)</a>
+        <div style="margin-top: auto; padding-top: 2rem;">
+            <a href="product.html" class="btn btn-primary" style="width: 100%; text-align: center;">Start Creating</a>
+        </div>
     </div>
 
     <header class="hero">
@@ -109,17 +111,126 @@
         </div>
     </section>
 
-    <footer style="padding: 50px 0; background: var(--text-dark); color: white;">
+    <section id="about" style="background: var(--bg-white);">
         <div class="container">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 30px; margin-bottom: 30px;">
-                <div class="logo serif" style="color: var(--primary-gold-light)">HTW DECOR</div>
-                <div class="nav-links">
-                    <a href="#">About Us</a>
-                    <a href="#">Contact</a>
-                    <a href="#">Privacy Policy</a>
+            <div class="about-grid">
+                <div class="animate-up">
+                    <span style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; color: var(--primary-gold); font-weight: 700;">About HTW Decor</span>
+                    <h2 class="serif" style="font-size: 3.5rem; margin-bottom: 2rem; margin-top: 0.5rem;">Who We Are?</h2>
+                    <div style="font-size: 1.05rem; line-height: 1.8; color: var(--text-dark);">
+                        <p style="margin-bottom: 1.2rem;">HTW Decor began in a season of learning, rebuilding, and believing not because everything was ready, but because I chose to start anyway.</p>
+                        <p style="margin-bottom: 1.2rem;">As an immigrant woman, independence became both a lesson and a necessity. From learning new skills, fixing things myself, and building step by step, this journey has been about turning uncertainty into courage and effort into growth.</p>
+                        <p style="margin-bottom: 1.2rem;">At the heart of this journey is my mother whose kindness, strength, and quiet sacrifices shaped the woman I am becoming. Long before this brand existed, she taught me resilience through love, generosity through action, and faith through consistency. Her example is the foundation beneath every step I take.</p>
+                        <p style="margin-bottom: 1.2rem;">HTW Decor is more than home décor. It is a reflection of becoming.</p>
+                        <p style="margin-bottom: 1.2rem; font-style: italic; color: var(--primary-gold-dark);">For those building quietly, learning as they go, and choosing faith over fear. For anyone who wants their space to feel like a reminder of strength, progress, and possibility.</p>
+                        <p style="margin-bottom: 1.2rem;">Every piece we create is inspired by the belief that beauty does not require perfection it grows where effort, hope, and kindness meet.</p>
+                        <p style="font-weight: 700;">If you are figuring life out one day at a time, you belong here.</p>
+                    </div>
+                </div>
+                <div class="animate-up" style="animation-delay: 0.2s;">
+                    <div class="glass" style="padding: 15px; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow-lg);">
+                        <img src="assets/about_luxury_decor.png" alt="HTW Decor Experience" style="border-radius: 20px;">
+                    </div>
                 </div>
             </div>
-            <p style="text-align: center; color: #888; font-size: 0.9rem;">&copy; 2026 HTW Decor. Elevating home aesthetics, one memory at a time.</p>
+
+            <!-- Value Cards from Screenshot -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 6rem;">
+                <div class="glass animate-up" style="padding: 3rem; text-align: center;">
+                    <div style="width: 60px; height: 60px; background: #1B4314; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white; font-size: 1.5rem;">⭐</div>
+                    <h3 class="serif" style="margin-bottom: 1rem;">Premium Quality</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Crisp, high-resolution prints with vibrant colors that make every photo stand out.</p>
+                </div>
+                <div class="glass animate-up" style="padding: 3rem; text-align: center; animation-delay: 0.1s;">
+                    <div style="width: 60px; height: 60px; background: #1B4314; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white; font-size: 1.5rem;">⚙️</div>
+                    <h3 class="serif" style="margin-bottom: 1rem;">Easy Personalization</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Simple checkout with image upload, making custom orders fast and stress-free.</p>
+                </div>
+                <div class="glass animate-up" style="padding: 3rem; text-align: center; animation-delay: 0.2s;">
+                    <div style="width: 60px; height: 60px; background: #1B4314; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white; font-size: 1.5rem;">🛍️</div>
+                    <h3 class="serif" style="margin-bottom: 1rem;">Great Value & Offers</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Bundle discounts, and exclusive deals for new and returning customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in Touch</h2>
+                <p>Have a question or need a custom order? Our team is here to help.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-card glass animate-up">
+                    <h3 class="serif" style="margin-bottom: 2rem;">Contact Details</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Our Location</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Worcester, Massachusetts</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Contact Us</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Mobile: +1 (774) 327 5303</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email Address</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">htwdecor@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form glass animate-up" style="animation-delay: 0.2s; padding: 3rem;">
+                    <h3 class="serif" style="margin-bottom: 2rem;">Write to Us</h3>
+                    <form action="#">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <input type="text" class="form-control" placeholder="Subject">
+                        <textarea class="form-control" rows="5" placeholder="Your Message" required style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: var(--bg-light); font-family: var(--font-body); margin-bottom: 1.5rem;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 100px 0 50px; background: var(--text-dark); color: white;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 60px; margin-bottom: 40px;">
+                <div class="footer-brand">
+                    <div class="logo serif" style="color: var(--primary-gold-light); margin-bottom: 1.5rem; justify-self: start; position: relative; left: 0; transform: none;">HTW DECOR</div>
+                    <p style="color: #888; max-width: 300px;">Transforming your favorite moments into luxury custom photo magnets. Quality decor inspired by resilience and growth.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 1rem;">
+                        <li><a href="index.html" style="color: #ccc; transition: var(--transition);">Home</a></li>
+                        <li><a href="#about" style="color: #ccc; transition: var(--transition);">About Us</a></li>
+                        <li><a href="product.html" style="color: #ccc; transition: var(--transition);">Shop Magnets</a></li>
+                        <li><a href="#contact" style="color: #ccc; transition: var(--transition);">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Follow Us</h4>
+                    <div style="display: flex; gap: 1.5rem; font-size: 1.2rem;">
+                        <a href="#" style="color: #ccc;">Instagram</a>
+                        <a href="#" style="color: #ccc;">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: #666; font-size: 0.85rem;">&copy; 2026 HTW Decor. All rights reserved. Elevating home aesthetics, one memory at a time.</p>
         </div>
     </footer>
 

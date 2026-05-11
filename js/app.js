@@ -17,29 +17,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     updateCartCount();
 
-    // Mobile Menu Toggle
+    // Mobile Menu Toggle (Sidebar)
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+    const menuOverlay = document.getElementById('menu-overlay');
+
+    const toggleMenu = (show) => {
+        if (show) {
+            mobileMenuOverlay.classList.add('active');
+            menuOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent scrolling
+        } else {
+            mobileMenuOverlay.classList.remove('active');
+            menuOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    };
 
     if (mobileMenuBtn && mobileMenuOverlay) {
         mobileMenuBtn.addEventListener('click', () => {
-            mobileMenuOverlay.classList.toggle('active');
-            // Animate hamburger to X
-            const spans = mobileMenuBtn.querySelectorAll('span');
-            spans[0].style.transform = mobileMenuOverlay.classList.contains('active') ? 'rotate(45deg) translate(5px, 5px)' : 'none';
-            spans[1].style.opacity = mobileMenuOverlay.classList.contains('active') ? '0' : '1';
-            spans[2].style.transform = mobileMenuOverlay.classList.contains('active') ? 'rotate(-45deg) translate(7px, -6px)' : 'none';
+            const isActive = mobileMenuOverlay.classList.contains('active');
+            toggleMenu(!isActive);
         });
+
+        // Close menu when clicking the overlay
+        if (menuOverlay) {
+            menuOverlay.addEventListener('click', () => toggleMenu(false));
+        }
 
         // Close menu when clicking a link
         mobileMenuOverlay.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenuOverlay.classList.remove('active');
-                const spans = mobileMenuBtn.querySelectorAll('span');
-                spans[0].style.transform = 'none';
-                spans[1].style.opacity = '1';
-                spans[2].style.transform = 'none';
-            });
+            link.addEventListener('click', () => toggleMenu(false));
         });
     }
 

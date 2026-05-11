@@ -65,11 +65,16 @@
                 <span></span>
             </div>
             <a href="index.html" class="logo serif">HTW DECOR</a>
-            <span style="font-weight: 600; letter-spacing: 2px;">SECURE CHECKOUT</span>
+            <div class="nav-right">
+                <span style="font-weight: 600; letter-spacing: 1px; font-size: 0.8rem; color: var(--primary-gold);">SECURE CHECKOUT</span>
+            </div>
         </div>
     </nav>
 
+    <div class="menu-overlay" id="menu-overlay"></div>
+
     <div class="mobile-menu" id="mobile-menu-overlay">
+        <div class="serif" style="font-size: 1.5rem; color: var(--primary-gold); margin-bottom: 2rem;">HTW DECOR</div>
         <a href="index.html">Home</a>
         <a href="product.html">Shop Magnets</a>
         <a href="cart.html">Back to Cart</a>
@@ -184,6 +189,33 @@
         </div>
     </main>
 
+    <footer style="padding: 100px 0 50px; background: var(--text-dark); color: white; margin-top: 100px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 60px; margin-bottom: 40px;">
+                <div class="footer-brand">
+                    <div class="logo serif" style="color: var(--primary-gold-light); margin-bottom: 1.5rem; justify-self: start; position: relative; left: 0; transform: none;">HTW DECOR</div>
+                    <p style="color: #888; max-width: 300px;">Secure checkout for your premium custom magnets. Your privacy and security are our top priorities.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 1rem;">
+                        <li><a href="index.html" style="color: #ccc;">Home</a></li>
+                        <li><a href="product.html" style="color: #ccc;">Shop Magnets</a></li>
+                        <li><a href="cart.html" style="color: #ccc;">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="serif" style="color: var(--primary-gold); margin-bottom: 1.5rem;">Secure Payment</h4>
+                    <div style="display: flex; gap: 1.5rem; font-size: 1.5rem;">
+                        <span>💳</span> <span>📱</span> <span>🅿️</span>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: #666; font-size: 0.85rem;">&copy; 2026 HTW Decor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
     <script>
         function selectPayment(element) {
             document.querySelectorAll('.payment-method').forEach(el => el.classList.remove('active'));
