@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalize Your Magnet | HTW Decor</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        .upload-area {
+            border: 2px dashed var(--primary-gold);
+            padding: 3rem;
+            text-align: center;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+            background: var(--bg-light);
+            position: relative;
+            overflow: hidden;
+        }
+        .upload-area:hover {
+            background: var(--primary-gold-light);
+            border-style: solid;
+        }
+        .preview-container {
+            display: none;
+            margin-top: 1rem;
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--primary-gold);
+        }
+        .preview-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .upload-info {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+        #add-to-cart[disabled] {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background: #ccc;
+        }
+        .price-tag {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body style="padding-top: 80px;">
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-content">
+            <a href="index.html" class="logo serif">HTW DECOR</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Shop Magnets</a></li>
+                <li><a href="index.html#how-it-works">How it Works</a></li>
+                <li><a href="cart.html" id="cart-count">Cart (0)</a></li>
+            </ul>
+            <a href="cart.html" class="btn btn-primary">Checkout</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 50px;">
+        <div class="product-grid">
+            <!-- Left: Image Gallery -->
+            <div class="product-images animate-up">
+                <div class="glass" style="padding: 10px;">
+                    <img src="assets/product_magnet_1.png" alt="Classic Square Magnet" id="main-product-img" style="border-radius: 8px;">
+                </div>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                    <img src="assets/product_magnet_1.png" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 80px; border-radius: 4px; cursor: pointer; border: 2px solid var(--primary-gold);">
+                    <img src="assets/product_magnet_2.png" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 80px; border-radius: 4px; cursor: pointer;">
+                </div>
+            </div>
+
+            <!-- Right: Details & Customization -->
+            <div class="product-details animate-up" style="animation-delay: 0.2s;">
+                <h1 class="serif" style="font-size: 3rem;">Classic Square Magnet</h1>
+                <p class="price-tag">$15.00</p>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">Our best-selling custom square magnets. High-definition printing on premium magnetic sheets with a luxury protective finish. Perfect for refrigerators, magnetic boards, or as a thoughtful gift.</p>
+
+                <div style="margin-bottom: 2.5rem;">
+                    <h3 class="serif" style="margin-bottom: 1rem;">1. Personalize Your Magnet</h3>
+                    <div class="upload-area" id="upload-box" onclick="document.getElementById('photo-upload').click()">
+                        <div id="upload-prompt">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📸</div>
+                            <p><strong>Click to upload your photo</strong></p>
+                            <p class="upload-info">Max file size: 10MB. Formats: JPG, PNG</p>
+                        </div>
+                        <div class="preview-container" id="preview-box">
+                            <img id="image-preview" src="" alt="Preview">
+                        </div>
+                    </div>
+                    <input type="file" id="photo-upload" style="display: none;" accept="image/*">
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <h3 class="serif" style="margin-bottom: 1rem;">2. Choose Quantity</h3>
+                    <select style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); font-family: var(--font-body);">
+                        <option value="1">1 Magnet ($15.00)</option>
+                        <option value="3">3 Magnets ($40.00) - Save $5!</option>
+                        <option value="5">5 Magnets ($60.00) - Best Value!</option>
+                    </select>
+                </div>
+
+                <button id="add-to-cart" class="btn btn-primary" style="width: 100%; padding: 20px;" disabled>Add to Cart</button>
+                <p id="upload-warning" style="color: #d9534f; font-size: 0.85rem; margin-top: 0.5rem; text-align: center;">Please upload a photo before adding to cart.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="padding: 50px 0; background: var(--text-dark); color: white; margin-top: 100px;">
+        <div class="container">
+            <p style="text-align: center; color: #888; font-size: 0.9rem;">&copy; 2026 HTW Decor. Premium Custom Decor.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        const uploadBox = document.getElementById('upload-box');
+        const photoUpload = document.getElementById('photo-upload');
+        const previewBox = document.getElementById('preview-box');
+        const imagePreview = document.getElementById('image-preview');
+        const uploadPrompt = document.getElementById('upload-prompt');
+        const addToCartBtn = document.getElementById('add-to-cart');
+        const uploadWarning = document.getElementById('upload-warning');
+
+        photoUpload.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    imagePreview.src = event.target.result;
+                    previewBox.style.display = 'block';
+                    uploadPrompt.style.display = 'none';
+                    addToCartBtn.disabled = false;
+                    uploadWarning.style.display = 'none';
+                    
+                    // Add success animation
+                    uploadBox.style.borderColor = 'var(--primary-gold)';
+                    uploadBox.style.background = '#f0fff0';
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        addToCartBtn.addEventListener('click', function() {
+            // Simple visual feedback
+            this.textContent = '✓ Added to Cart';
+            this.style.background = '#28a745';
+            this.disabled = true;
+            
+            // Save to "cart" in localStorage for demo purposes
+            let cartCount = parseInt(localStorage.getItem('cartCount') || 0);
+            cartCount++;
+            localStorage.setItem('cartCount', cartCount);
+            document.getElementById('cart-count').textContent = `Cart (${cartCount})`;
+            
+            setTimeout(() => {
+                window.location.href = 'cart.html';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
