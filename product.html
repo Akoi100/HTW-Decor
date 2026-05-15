@@ -31,10 +31,11 @@
             display: none;
             margin-top: 1rem;
             width: 100%;
-            height: 200px;
+            aspect-ratio: 2.5 / 3.5; /* Exact size requested */
             border-radius: 8px;
             overflow: hidden;
-            border: 1px solid var(--primary-gold);
+            border: 1px solid var(--primary-lavender);
+            box-shadow: var(--shadow-lg);
         }
         .preview-container img {
             width: 100%;
@@ -53,7 +54,7 @@
         }
         .price-tag {
             font-size: 2rem;
-            color: var(--primary-gold);
+            color: var(--primary-lavender);
             font-weight: 700;
             margin: 1rem 0;
         }
@@ -72,7 +73,9 @@
                 <span></span>
                 <span></span>
             </div>
-            <a href="index.html" class="logo serif">HTW DECOR</a>
+            <a href="index.html" class="logo">
+                <img src="logo.jpeg" alt="HTW Decor Logo">
+            </a>
             <div class="nav-right">
                 <a href="cart.html" class="btn btn-primary">Checkout</a>
             </div>
@@ -82,7 +85,9 @@
     <div class="menu-overlay" id="menu-overlay"></div>
 
     <div class="mobile-menu" id="mobile-menu-overlay">
-        <div class="serif" style="font-size: 1.5rem; color: var(--primary-gold); margin-bottom: 2rem;">HTW DECOR</div>
+        <div style="margin-bottom: 2rem;">
+            <img src="logo.jpeg" alt="HTW Decor" style="height: 50px;">
+        </div>
         <a href="index.html">Home</a>
         <a href="index.html#about">About Us</a>
         <a href="product.html">Shop Magnets</a>
@@ -95,20 +100,20 @@
         <div class="product-grid">
             <!-- Left: Image Gallery -->
             <div class="product-images animate-up">
-                <div class="glass" style="padding: 10px;">
-                    <img src="assets/product_magnet_1.png" alt="Classic Square Magnet" id="main-product-img" style="border-radius: 8px;">
+                <div class="glass" style="padding: 10px; aspect-ratio: 2.5 / 3.5; display: flex; align-items: center; justify-content: center;">
+                    <img src="magnet sizes.jpeg" alt="Premium Rectangular Magnet" id="main-product-img" style="border-radius: 8px; width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="display: flex; gap: 1rem; margin-top: 1rem;">
-                    <img src="assets/product_magnet_1.png" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 80px; border-radius: 4px; cursor: pointer; border: 2px solid var(--primary-gold);">
-                    <img src="assets/product_magnet_2.png" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 80px; border-radius: 4px; cursor: pointer;">
+                    <img src="magnet sizes.jpeg" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 112px; border-radius: 4px; cursor: pointer; border: 2px solid var(--primary-lavender); object-fit: cover;">
+                    <img src="assets/product_magnet_2.png" onclick="document.getElementById('main-product-img').src=this.src" style="width: 80px; height: 112px; border-radius: 4px; cursor: pointer; object-fit: cover;">
                 </div>
             </div>
 
             <!-- Right: Details & Customization -->
             <div class="product-details animate-up" style="animation-delay: 0.2s;">
-                <h1 class="serif" style="font-size: 3rem;">Classic Square Magnet</h1>
+                <h1 class="serif" style="font-size: 3rem;">Premium Rectangular Magnet</h1>
                 <p class="price-tag">$15.00</p>
-                <p style="margin-bottom: 2rem; color: var(--text-muted);">Our best-selling custom square magnets. High-definition printing on premium magnetic sheets with a luxury protective finish. Perfect for refrigerators, magnetic boards, or as a thoughtful gift.</p>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">Our premium 2.5" x 3.5" custom magnets. High-definition printing on luxury magnetic material with a durable, high-resolution finish. Perfect for preserving your most cherished moments.</p>
 
                 <div style="margin-bottom: 2.5rem;">
                     <h3 class="serif" style="margin-bottom: 1rem;">1. Personalize Your Magnet</h3>
@@ -144,7 +149,9 @@
         <div class="container">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 60px; margin-bottom: 40px;">
                 <div class="footer-brand">
-                    <div class="logo serif" style="color: var(--primary-gold-light); margin-bottom: 1.5rem; justify-self: start; position: relative; left: 0; transform: none;">HTW DECOR</div>
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+                        <img src="logo.jpeg" alt="HTW Decor Logo" style="height: 60px;">
+                    </a>
                     <p style="color: #888; max-width: 300px;">Transforming your favorite moments into luxury custom photo magnets.</p>
                 </div>
                 <div class="footer-links">
@@ -190,8 +197,8 @@
                     uploadWarning.style.display = 'none';
                     
                     // Add success animation
-                    uploadBox.style.borderColor = 'var(--primary-gold)';
-                    uploadBox.style.background = '#f0fff0';
+                    uploadBox.style.borderColor = 'var(--primary-lavender)';
+                    uploadBox.style.background = '#f9f8fb';
                 };
                 reader.readAsDataURL(file);
             }
